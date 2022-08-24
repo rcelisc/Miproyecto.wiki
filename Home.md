@@ -1,5 +1,5 @@
 ## Proyecto Agilismo
-###Integrantes
+### Integrantes
 
 |Nombre                 |  Correo                         |
 |-----------------------|---------------------------------|
